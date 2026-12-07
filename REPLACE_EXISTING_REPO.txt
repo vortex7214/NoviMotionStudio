@@ -1,0 +1,4 @@
+REPLACE THE EXISTING REPOSITORY FILES
+Upload the CONTENTS of this folder to the ROOT of your existing GitHub repository (not the enclosing folder). Replace files when prompted. Keep app/ and .github/ at the repository root. Commit to main. Actions starts the build.
+When green: Actions > successful run > Artifacts > NoviMotion-debug-apk > extract > install app-debug.apk.
+This is source code, not an APK. It is an early prototype, not a finished editor.
